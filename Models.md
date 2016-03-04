@@ -16,10 +16,21 @@
 * Password
 * IsDelete?
 * Projects[...]
+* @Organization
+* profile{}
+	- Name
+	- Age
+	- Gender
+	- Education
+	- Specialty
+	- Avatar
+	- Introduce	
 
 ##Organization
 * OrganizationId
 * Name
+* parent
+* child
 
 ##Project
 * ProjectId
